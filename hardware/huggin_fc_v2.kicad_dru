@@ -1,0 +1,11 @@
+(version 1)
+
+# JLCPCB 4-Layer Free-Tier Standard Rules (JLC04161H-7628)
+(rule "JLCPCB_4L_Standard"
+  (constraint track_width (min 0.127mm))
+  (constraint clearance (min 0.127mm))
+  (constraint via_diameter (min 0.40mm))
+  (constraint via_drill (min 0.20mm))
+  (constraint annular_width (min 0.10mm))
+  (constraint edge_clearance (min 0.30mm))
+)
